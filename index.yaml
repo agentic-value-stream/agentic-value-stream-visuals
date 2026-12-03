@@ -1,0 +1,42 @@
+id: AVS:VISUALS:index
+canonical_name: Agentic Value Stream visual sources
+status: candidate
+version: 1.7.0
+note: 'Every governed view of the concept. Sources are reproducible: each Mermaid file renders to the
+  same diagram on every render.'
+rendering:
+  tool: mermaid-cli
+  command: mmdc -i mermaid/<name>.mmd -o mermaid/<name>.svg
+  note: Labels use HTML break tags rather than literal newlines so the diagrams render identically across
+    Mermaid versions and on GitHub.
+visuals:
+- id: AVS-VIS-01
+  file: mermaid/01-semantic-position.mmd
+  title: Semantic Position in the Enterprise Stack
+- id: AVS-VIS-02
+  file: mermaid/02-definition-decomposition.mmd
+  title: Definition Decomposition
+- id: AVS-VIS-03
+  file: mermaid/03-eight-characteristics.mmd
+  title: The Eight Characteristics
+- id: AVS-VIS-04
+  file: mermaid/04-concept-properties.mmd
+  title: Concept Properties
+- id: AVS-VIS-05
+  file: mermaid/05-relationship-model.mmd
+  title: Relationship Model
+- id: AVS-VIS-06
+  file: mermaid/06-intervention-model.mmd
+  title: Intervention Model
+- id: AVS-VIS-07
+  file: mermaid/07-invariants.mmd
+  title: 'Invariants: What the Concept Is Not'
+- id: AVS-VIS-08
+  file: mermaid/08-concept-lifecycle.mmd
+  title: Concept Lifecycle
+- id: AVS-VIS-09
+  file: mermaid/09-repository-portfolio.mmd
+  title: Repository Portfolio Map
+- id: AVS-VIS-10
+  file: mermaid/10-catalog-binding.mmd
+  title: Binding to the Value Stream Catalog
