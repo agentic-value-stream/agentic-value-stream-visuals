@@ -1,0 +1,12 @@
+graph TD
+    ORG["agentic-value-stream<br/>the organising portfolio"] --> AUTH["agentic-value-stream<br/>THE AUTHORITY<br/>canonical concept record"]
+    ORG --> SPEC["agentic-value-stream-spec<br/>normative specification"]
+    ORG --> GOV["agentic-value-stream-governance<br/>ADRs, CRs, Findings"]
+    ORG --> EX["agentic-value-stream-examples<br/>worked examples"]
+    ORG --> MAP["agentic-value-stream-mappings<br/>ES, WSF, OpenDEA, DEA catalog"]
+    ORG --> VIS["agentic-value-stream-visuals<br/>reproducible diagrams"]
+    ORG --> PROBE["agentic-value-stream-test-probe<br/>conformance harness"]
+    ORG --> GH[".github<br/>profile and community files"]
+    AUTH -.->|derived from| SPEC
+    AUTH -.->|governed by| GOV
+    AUTH -.->|verified by| PROBE
